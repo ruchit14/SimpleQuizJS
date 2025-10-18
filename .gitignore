@@ -1,0 +1,11 @@
+# System / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Node (if later added)
+node_modules/
+
+# Python caches
+__pycache__/
+*.pyc

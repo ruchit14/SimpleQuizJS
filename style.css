@@ -1,0 +1,79 @@
+/* Simple Quiz styles */
+:root{
+	--max-width: 800px;
+	--accent:#2b6cb0;
+	--muted:#666;
+}
+
+*{box-sizing:border-box}
+body{
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	margin:0;
+	padding:24px;
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	background:#f7fafc;
+	color:#111;
+}
+
+main{
+	width:100%;
+	max-width:var(--max-width);
+}
+
+.site-header{
+	text-align:center;
+	margin-bottom:18px;
+}
+.site-header h1{
+	margin:0;
+	font-size:2rem;
+	letter-spacing:2px;
+}
+
+.question{
+	background:white;
+	border:1px solid #e2e8f0;
+	padding:14px;
+	border-radius:6px;
+	margin-bottom:12px;
+}
+.question-text{
+	margin:0 0 8px 0;
+	font-weight:600;
+}
+.options label{
+	display:block;
+	margin:6px 0;
+	cursor:pointer;
+}
+.options input[type="radio"]{
+	margin-right:8px;
+}
+
+.form-actions{display:flex;justify-content:flex-end;margin-top:8px}
+#submit-btn{
+	background:var(--accent);
+	color:white;
+	border:0;
+	padding:10px 16px;
+	border-radius:6px;
+	font-weight:600;
+	cursor:pointer;
+}
+#submit-btn:hover{opacity:.95}
+
+#result{
+	margin-top:16px;
+	background:#fff8dc;
+	border:1px solid #f0e6b8;
+	padding:10px 12px;
+	border-radius:6px;
+}
+
+@media (max-width:600px){
+	body{padding:12px}
+	.site-header h1{font-size:1.6rem}
+}
+
